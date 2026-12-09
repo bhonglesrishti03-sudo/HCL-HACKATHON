@@ -133,6 +133,232 @@ Appointments are not saved permanently, so they will be reset when the applicati
 
 While building this project, I got practical experience with Java Records, Streams, lambda expressions, Optional, sealed interfaces and the modern Date-Time API.
 
+## Tested Response
+PS C:\Users\HP\Desktop\SMART HOSPITAL APPOINMENT MANAGEMENT SYSTEM> java -cp out hospital.Main
+
+==========================================
+  SMART HOSPITAL APPOINTMENT MANAGEMENT
+==========================================
+
+
+------------ MAIN MENU ------------
+1.  Display All Doctors
+2.  Search Doctor by Specialization
+3.  Search Patient by ID
+4.  Book Appointment
+5.  Display All Appointments
+6.  Cancel Appointment
+7.  Display Today's Appointments
+8.  View Appointment Statistics
+9.  View Total Revenue
+10. Doctor-wise Appointment Report
+11. Generate Asynchronous Report
+12. Filter Doctors (Fee > 600)
+13. Sort Doctors by Fee
+14. Search Appointment by ID
+15. Generate Complete Hospital Report
+0.  Exit
+----------------------------------
+
+Enter your choice: 1
+
+========== DOCTOR LIST ==========
+ID: 101 | Dr. Amit     | Cardiologist    | Fee: Rs.800.00
+ID: 102 | Dr. Priya    | Dermatologist   | Fee: Rs.600.00
+ID: 103 | Dr. Rahul    | Neurologist     | Fee: Rs.1000.00
+ID: 104 | Dr. Neha     | Dentist         | Fee: Rs.500.00
+ID: 105 | Dr. Karan    | Orthopedic      | Fee: Rs.700.00
+
+------------ MAIN MENU ------------
+1.  Display All Doctors
+2.  Search Doctor by Specialization
+3.  Search Patient by ID
+4.  Book Appointment
+5.  Display All Appointments
+6.  Cancel Appointment
+7.  Display Today's Appointments
+8.  View Appointment Statistics
+9.  View Total Revenue
+10. Doctor-wise Appointment Report
+11. Generate Asynchronous Report
+12. Filter Doctors (Fee > 600)
+13. Sort Doctors by Fee
+14. Search Appointment by ID
+15. Generate Complete Hospital Report
+0.  Exit
+----------------------------------
+
+Enter your choice: 3
+Enter Patient ID: 201
+ID: 201 | Name: Rahul        | Age: 25 | Phone: 9876543210
+
+------------ MAIN MENU ------------
+1.  Display All Doctors
+2.  Search Doctor by Specialization
+3.  Search Patient by ID
+4.  Book Appointment
+5.  Display All Appointments
+6.  Cancel Appointment
+7.  Display Today's Appointments
+8.  View Appointment Statistics
+9.  View Total Revenue
+10. Doctor-wise Appointment Report
+11. Generate Asynchronous Report
+12. Filter Doctors (Fee > 600)
+13. Sort Doctors by Fee
+14. Search Appointment by ID
+15. Generate Complete Hospital Report
+0.  Exit
+----------------------------------
+
+Enter your choice: 4
+Enter Patient ID: 201
+Enter Doctor ID: 101
+Enter date (yyyy-MM-dd): 2026-12-12
+Enter time (HH:mm): 10:30
+
+========== CONFIRMATION ==========
+Appointment ID : 5001
+Patient         : Rahul (ID: 201)
+Doctor          : Dr. Amit (ID: 101)
+Date            : 12-12-2026
+Time            : 10:30 am
+Consultation Fee: Rs.800.00
+Status          : BOOKED
+
+Appointment booked successfully!
+
+------------ MAIN MENU ------------
+1.  Display All Doctors
+2.  Search Doctor by Specialization
+3.  Search Patient by ID
+4.  Book Appointment
+5.  Display All Appointments
+6.  Cancel Appointment
+7.  Display Today's Appointments
+8.  View Appointment Statistics
+9.  View Total Revenue
+10. Doctor-wise Appointment Report
+11. Generate Asynchronous Report
+12. Filter Doctors (Fee > 600)
+13. Sort Doctors by Fee
+14. Search Appointment by ID
+15. Generate Complete Hospital Report
+0.  Exit
+----------------------------------
+
+Enter your choice: 8
+
+===== APPOINTMENT STATISTICS =====
+
+Total Appointments: 1
+Booked Appointments: 1
+Cancelled Appointments: 0
+Busiest Doctor: Dr. Amit
+
+------------ MAIN MENU ------------
+1.  Display All Doctors
+2.  Search Doctor by Specialization
+3.  Search Patient by ID
+4.  Book Appointment
+5.  Display All Appointments
+6.  Cancel Appointment
+7.  Display Today's Appointments
+8.  View Appointment Statistics
+9.  View Total Revenue
+10. Doctor-wise Appointment Report
+11. Generate Asynchronous Report
+12. Filter Doctors (Fee > 600)
+13. Sort Doctors by Fee
+14. Search Appointment by ID
+15. Generate Complete Hospital Report
+0.  Exit
+----------------------------------
+
+Enter your choice: 9
+Total Revenue: Rs.800.00
+
+------------ MAIN MENU ------------
+1.  Display All Doctors
+2.  Search Doctor by Specialization
+3.  Search Patient by ID
+4.  Book Appointment
+5.  Display All Appointments
+6.  Cancel Appointment
+7.  Display Today's Appointments
+8.  View Appointment Statistics
+9.  View Total Revenue
+10. Doctor-wise Appointment Report
+11. Generate Asynchronous Report
+12. Filter Doctors (Fee > 600)
+13. Sort Doctors by Fee
+14. Search Appointment by ID
+15. Generate Complete Hospital Report
+0.  Exit
+----------------------------------
+
+Enter your choice: 10
+
+===== DOCTOR-WISE APPOINTMENTS =====
+Dr. Amit : 1
+
+------------ MAIN MENU ------------
+1.  Display All Doctors
+2.  Search Doctor by Specialization
+3.  Search Patient by ID
+4.  Book Appointment
+5.  Display All Appointments
+6.  Cancel Appointment
+7.  Display Today's Appointments
+8.  View Appointment Statistics
+9.  View Total Revenue
+10. Doctor-wise Appointment Report
+11. Generate Asynchronous Report
+12. Filter Doctors (Fee > 600)
+13. Sort Doctors by Fee
+14. Search Appointment by ID
+15. Generate Complete Hospital Report
+0.  Exit
+----------------------------------
+
+Enter your choice: 11
+
+========== ASYNC HOSPITAL REPORT ==========
+Total Appointments     : 1
+Booked Appointments    : 1
+Cancelled Appointments : 0
+Total Revenue: Rs.800.00
+
+Doctor Wise Appointments:
+Dr. Amit : 1
+Busiest Doctor: Dr. Amit
+
+Async report generated successfully!
+
+------------ MAIN MENU ------------
+1.  Display All Doctors
+2.  Search Doctor by Specialization
+3.  Search Patient by ID
+4.  Book Appointment
+5.  Display All Appointments
+6.  Cancel Appointment
+7.  Display Today's Appointments
+8.  View Appointment Statistics
+9.  View Total Revenue
+10. Doctor-wise Appointment Report
+11. Generate Asynchronous Report
+12. Filter Doctors (Fee > 600)
+13. Sort Doctors by Fee
+14. Search Appointment by ID
+15. Generate Complete Hospital Report
+0.  Exit
+----------------------------------
+
+Enter your choice: 0
+
+Thank you for using Smart Hospital Management System!
+
+
 I also worked with asynchronous programming using `Callable`, `Future` and `CompletableFuture`, which helped me understand how multiple tasks can be executed concurrently.
 
 ---
